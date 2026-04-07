@@ -1,0 +1,23 @@
+[
+  {
+    "nombre": "Julieta",
+    "edad": "6 años",
+    "tipoAnimal": "perro",
+    "colorAnimal": "amarillo",
+    "enfermedad": "moquillo"
+  },
+  {
+    "nombre": "Julieta",
+    "edad": "6 años",
+    "animal": "perro",
+    "color": "amarillo",
+    "enfermedad": "moquillo"
+  },
+  {
+    "nombre": "Benito",
+    "edad": "2 años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "vomitos"
+  }
+]
