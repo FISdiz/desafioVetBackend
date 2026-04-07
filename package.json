@@ -1,0 +1,22 @@
+{
+  "name": "desafiovetbackend",
+  "version": "1.0.0",
+  "description": "Desafio Veterinaria",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FISdiz/desafioVetBackend.git"
+  },
+  "author": "Felipe Salazar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FISdiz/desafioVetBackend/issues"
+  },
+  "homepage": "https://github.com/FISdiz/desafioVetBackend#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
